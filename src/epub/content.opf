@@ -37,7 +37,7 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85118649</meta>
 		<meta property="schema:genre">Science Fiction</meta>
-		<dc:abstract>In a futuristic dystopian city, the son of the city’s mastermind falls in love with a revolutionary activist.</dc:abstract>
+		<meta property="schema:abstract">In a futuristic dystopian city, the son of the city’s mastermind falls in love with a revolutionary activist.</meta>
 		<dc:description>
 			&lt;p&gt;Set in a futuristic dystopian city, &lt;i&gt;Metropolis&lt;/i&gt; revolves around the stark divide between the affluent ruling class, who reside in luxurious skyscrapers above ground, and the oppressed working class laboring in dismal conditions below. The city is run by the powerful Joh Fredersen, who oversees the vast industrial complex that sustains the city. The plot takes a dramatic turn when Joh Fredersen’s son, Freder, discovers the harsh reality of the workers’ plight and becomes determined to bridge the gap between the two classes.&lt;/p&gt;
 			&lt;p&gt;As Freder delves deeper into the city’s secrets, he encounters Maria, a compassionate woman advocating for workers’ rights. The plot thickens as the city faces the impending threat of rebellion from the oppressed laborers. Joh Fredersen, driven by his desire to maintain control, enlists the help of the brilliant scientist Rotwang to develop a humanoid robot with Maria’s likeness. The robot is intended to manipulate and control the workers, escalating tensions and leading to a dramatic climax that explores themes of class struggle, technology, and the consequences of unchecked industrialization.&lt;/p&gt;
