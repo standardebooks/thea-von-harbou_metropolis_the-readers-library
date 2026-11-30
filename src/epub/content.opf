@@ -70,7 +70,8 @@
 		<meta property="file-as" refines="#transcriber-1">Scott, Richard</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Colin Choat</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">Choat, Colin</meta>
+		<meta property="file-as" refines="#transcriber-2">Choat, Colinin</meta>
+		<meta property="schema:alternateName" refines="#transcriber-2">Col Choat</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-3">Roy Glashan</dc:contributor>
 		<meta property="file-as" refines="#transcriber-3">Glashan, Roy</meta>
